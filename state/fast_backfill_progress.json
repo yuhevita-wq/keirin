@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "next_date": "2027-01-01",
-  "days_attempted": 1461,
+  "next_date": "2027-01-02",
+  "days_attempted": 1462,
   "days_archived": 1413,
-  "days_failed": 48,
+  "days_failed": 49,
   "days_partial": 59,
   "failed_dates": [
     "2026-11-14",
@@ -53,17 +53,18 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "last_batch": {
-    "from": "2026-12-31",
-    "to": "2026-12-31",
+    "from": "2027-01-01",
+    "to": "2027-01-01",
     "attempted": 1,
     "archived": 0,
     "partial": 0,
     "failed": 1,
     "missing_days": [
-      "2026-12-31"
+      "2027-01-01"
     ],
     "manual": false,
     "races": 0,
